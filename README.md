@@ -1,4 +1,4 @@
-# 🧠 NN & CNN: Neural Networks and Convolutional Neural Networks
+# 🧠 Neural Networks and Convolutional Neural Networks
 
 This project presents a complete deep-learning workflow using **Fully Connected Neural Networks (NNs)** and **Convolutional Neural Networks (CNNs)**.  
 It walks through designing, training, optimizing, and evaluating neural architectures for both **tabular binary classification** and **image classification** tasks.
